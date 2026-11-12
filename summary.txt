@@ -1,0 +1,4 @@
+Тапсырыстар саны: 10
+Ortasha soma: 141100
+Biregei klient sany: 5
+En belsendi klient: Aigerim
